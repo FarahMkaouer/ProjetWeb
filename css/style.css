@@ -1,0 +1,1131 @@
+/* =====================================================
+   style.css : feuille de style unique
+   Les règles communes (ex-style.css) sont globales.
+   Les règles propres à chaque page sont limitées à leur page
+   grâce à :has() (ex. main:has(.logo) pour Stages), sans rien
+   changer dans les fichiers HTML.
+   ===================================================== */
+
+/* ---------- COMMUN (ex-style.css) ---------- */
+body{
+    background-color: #FFF5EE;
+    font-family: 'Poppins', sans-serif;
+    color: #4A3B3F;
+    margin: 0;
+}
+main{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 32px;
+}
+.infos{
+    flex: 1;
+    min-width: 300px;
+}
+.pinkF{
+    color: #B8456F;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+}
+.nomP{
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    line-height: 1.1;
+    color: #4A3B3F;
+    margin: 0 0 16px;
+}
+.description{
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin: 0 0 24px;
+}
+.buttonpink, .buttonpinkec{
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 28px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}
+.buttonpink{
+    background-color: #B8456F;
+    color: white;
+    border: 2px solid #B8456F;
+}
+.buttonpink:hover{
+    background-color: #A33B5C;
+    border-color: #A33B5C;
+}
+.buttonpinkec{
+    background-color: white;
+    color: #B8456F;
+    border: 2px solid #F8C8DC;
+}
+.buttonpinkec:hover{
+    background-color: #B8456F;
+    border-color: #B8456F;
+    color: white;
+}
+.carte{
+    background-color: white;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(216, 112, 147, 0.15);
+}
+.nomp {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #4A3B3F;
+    margin: 0 0 18px;
+}
+
+/* ---------- PAGE : INDEX (ex-index.css) ---------- */
+body:has(.nav) .nomPrenom{
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #B8456F;
+    margin: 0;
+    padding: 0;
+}
+body:has(.nav) .nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+body:has(.nav) ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+/* ---------- PAGE : ACCUEIL (ex-accueil.css) ---------- */
+.acc{
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    flex-wrap: wrap;
+}
+.acc img{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+}
+.boutons{
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.reseaux{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.social{
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid #F8C8DC;
+    color: #4A3B3F;
+    text-decoration: none;
+    font-size: 13px;
+}
+.social:hover{
+    background-color: #B8456F;
+    border-color: #B8456F;
+    color: white;
+}
+main:has(.acc) .cartes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 56px;
+}
+main:has(.acc) .carte{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-sizing: border-box;
+    width: auto;
+}
+main:has(.acc) .carte h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+main:has(.acc) .carte p{
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+main:has(.acc) .carte .buttonpink{
+    margin-top: auto;
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+/* ---------- PAGE : PARCOURS (ex-parcours.css) ---------- */
+.parcours{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 56px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.parcours .diplomes{
+    width: 280px;
+    flex: none;
+}
+.parcours figure{
+    margin: 0 0 24px;
+}
+.parcours figure img{
+    width: 100%;
+    border-radius: 18px;
+    border: 6px solid white;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+    box-sizing: border-box;
+}
+.parcours figcaption{
+    margin-top: 8px;
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+}
+.parcours .cartes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.parcours .carte{
+    position: relative;
+    padding-left: 56px;
+}
+.parcours .circle{
+    position: absolute;
+    left: 24px;
+    top: 30px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #D87093;
+    box-shadow: 0 0 0 5px #F8C8DC;
+}
+.parcours .carte .nomP{
+    font-size: 20px;
+    margin: 4px 0 0;
+}
+
+/* ---------- PAGE : COMPÉTENCES (ex-competence.css) ---------- */
+main:has(.competence-item) .cartes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+    align-items: stretch;
+}
+main:has(.competence-item) .carte {
+    background-color: white;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(216, 112, 147, 0.15);
+    box-sizing: border-box;
+}
+main:has(.competence-item) .nomp {
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 26px;
+    margin: 0 0 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+main:has(.competence-item) .competence-item {
+    margin-bottom: 14px;
+    width: 100%;
+}
+main:has(.competence-item) .competence-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    height: 22px;
+    line-height: 22px;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+main:has(.competence-item) .competence-info span:first-child {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+main:has(.competence-item) .competence-info span:last-child {
+    flex: none;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+main:has(.competence-item) progress {
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    display: block;
+    border-radius: 20px;
+    overflow: hidden;
+}
+main:has(.competence-item) progress::-webkit-progress-bar {
+    background: #F3E5D9;
+    border-radius: 20px;
+}
+main:has(.competence-item) progress::-webkit-progress-value {
+    background: #D87093;
+    border-radius: 20px;
+}
+main:has(.competence-item) progress::-moz-progress-bar {
+    background: #D87093;
+    border-radius: 20px;
+}
+
+/* ---------- PAGE : STAGES (ex-stage.css) ---------- */
+main:has(.logo) .des{
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 0 32px;
+}
+main:has(.logo) .cartes{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+main:has(.logo) .carte{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+main:has(.logo) .logo{
+    flex: none;
+    width: 150px;
+    height: 100px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main:has(.logo) .texte{
+    flex: 1;
+}
+main:has(.logo) .logo img{
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+}
+main:has(.logo) .gras{
+    font-weight: 600;
+    margin: 0 0 8px;
+    line-height: 1.6;
+}
+main:has(.logo) .EL{
+    font-weight: normal;
+}
+
+/* ---------- PAGE : ÉVÉNEMENTS (ex-evenement.css) ---------- */
+main:has(.galerie) .galerie{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+main:has(.galerie) figure{
+    flex: 1;
+    margin: 0;
+}
+main:has(.galerie) figure img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 6px solid white;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+    box-sizing: border-box;
+}
+main:has(.galerie) figcaption{
+    margin-top: 8px;
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+}
+main:has(.galerie) .carte{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+/* ---------- PAGE : MATIÈRES (ex-matiere.css) ---------- */
+main:has(table) .pink1 {
+    background-color: #A33B5C;
+    color: white;
+    text-align: left;
+    font-size: 18px;
+    padding: 12px;
+}
+main:has(table) .pink2 {
+    background-color: #F8C8DC;
+    text-align: center;
+    font-weight: bold;
+}
+main:has(table) .pink3 {
+    background-color: #fcd8e7;
+    font-weight: bold;
+    text-align: left;
+}
+main:has(table) .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+main:has(table) table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(163, 59, 92, 0.10);
+    margin: 25px auto;
+}
+main:has(table) th,
+main:has(table) td {
+    border: 1px solid #F8C8DC;
+    padding: 9px 12px;
+    font-size: 13px;
+    text-align: left;
+}
+main:has(table) th {
+    font-weight: bold;
+}
+main:has(table) td {
+    color: #62565A;
+}
+main:has(table) tr:hover {
+    background-color: #fff7fa;
+}
+main:has(table) a {
+    color: #A33B5C;
+    text-decoration: none;
+}
+main:has(table) a:hover {
+    text-decoration: underline;
+}
+main:has(.texteavecnonbr) .cartes{
+    display:flex;
+    gap: 24px;
+}
+main:has(.texteavecnonbr) .carte{
+    flex: 1;
+}
+main:has(.texteavecnonbr) .carte video,
+main:has(.texteavecnonbr) .carte img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 18px;
+    margin-bottom: 16px;
+}
+/* ---------- PAGE : QUIZZ ---------- */
+.des{
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 0 32px;
+}
+main:has(#quizFormRadio) .carte{
+    max-width: 720px;
+}
+.consigne{
+    font-size: 13px;
+    font-style: italic;
+    color: #8A5A6A;
+    margin: 0 0 16px;
+}
+.carte3{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background-color: #FFF5EE;
+    border: 1px solid #F8C8DC;
+    border-radius: 12px;
+}
+.carte3 label{
+    flex: 1;
+    font-size: 15px;
+    cursor: pointer;
+}
+.carte3:has(input:checked){
+    background-color: #FDE8EF;
+    border-color: #B8456F;
+}
+.carte3:has(input:disabled) label{
+    cursor: default;
+}
+button.buttonpink{
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 16px;
+}
+.resultat{
+    max-width: 720px;
+    margin-top: 32px;
+}
+.carte2 ol{
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+main:has(.contact) .contact{
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+main:has(.contact) form.carte{
+    padding: 32px;
+}
+main:has(.contact) form .nomp{
+    font-size: 26px;
+    margin: 0 0 24px;
+}
+main:has(.contact) .deux{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+main:has(.contact) label{
+    display: block;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+main:has(.contact) input,
+main:has(.contact) textarea{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+    padding: 13px 16px;
+    border: 1px solid #F8C8DC;
+    border-radius: 12px;
+    background-color: #FFF5EE;
+    font-family: inherit;
+    font-size: 14px;
+    color: #4A3B3F;
+    transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+main:has(.contact) input::placeholder,
+main:has(.contact) textarea::placeholder{
+    color: #B9A5AB;
+}
+main:has(.contact) input:focus,
+main:has(.contact) textarea:focus{
+    outline: none;
+    background-color: white;
+    border-color: #B8456F;
+    box-shadow: 0 0 0 4px rgba(216, 112, 147, 0.18);
+}
+main:has(.contact) textarea{
+    resize: vertical;
+    min-height: 140px;
+}
+main:has(.contact) form .buttonpink{
+    width: 100%;
+    padding: 14px 24px;
+    font-size: 15px;
+    margin-top: 6px;
+}
+.erreur{
+    color: #c82333;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+.succes {
+    background-color: #FDE8EF;
+    color: #A33B5C;
+    border: 1px solid #F8C8DC;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 16px 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    animation: apparition 0.5s ease both;
+}
+
+.succes span {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+/* colonne de droite */
+main:has(.contact) .coordonnees{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+main:has(.contact) .coordonnees figure{
+    margin: 0;
+}
+main:has(.contact) .coordonnees video{
+    display: block;
+    width: 100%;
+    aspect-ratio: 800 / 520;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+}
+main:has(.contact) address.carte{
+    font-style: normal;
+    padding: 12px 20px;
+}
+main:has(.contact) .info{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    padding: 12px 0;
+    font-size: 14px;
+    border-bottom: 1px solid #FDE8EF;
+}
+main:has(.contact) .info:last-child{
+    border-bottom: none;
+}
+main:has(.contact) .info strong{
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #8A5A6A;
+    margin-bottom: 2px;
+}
+main:has(.contact) .icone{
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FDE8EF;
+    color: #B8456F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main:has(.contact) address a{
+    color: #A33B5C;
+    text-decoration: none;
+}
+main:has(.contact) address a:hover{
+    text-decoration: underline;
+}
+main:has(.temoignage) .temoignage{
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+main:has(.temoignage) .images{
+    width: 240px;
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+main:has(.temoignage) figure{
+    margin: 0;
+}
+main:has(.temoignage) figure img{
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+}
+main:has(.temoignage) .logoiit img{
+    height: 120px;
+    object-fit: contain;
+    background-color: white;
+}
+main:has(.temoignage) .carte2{
+    flex: 1;
+    background-color: #F5E6DA;
+    border-radius: 18px;
+    padding: 24px 28px;
+    box-shadow: 0 4px 16px rgba(216, 112, 147, 0.15);
+}
+main:has(.temoignage) .guillemet{
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1;
+    color: #D87093;
+}
+main:has(.temoignage) .texteavecnonbr p{
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 0 0 16px;
+}
+main:has(.temoignage) .texteavecnonbr .auteur{
+    color: #B8456F;
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* =====================================================
+   ANIMATIONS DE TOUTES LES PAGES
+   ===================================================== */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- ACCUEIL ---------- */
+
+main:has(.acc) .acc {
+    animation: apparition 0.8s ease both;
+}
+
+main:has(.acc) .cartes .carte {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.acc) .cartes .carte:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+main:has(.acc) .cartes .carte:nth-child(2) {
+    animation-delay: 0.35s;
+}
+
+main:has(.acc) .cartes .carte:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+/* ---------- COMPÉTENCES ---------- */
+
+main:has(.competence-item) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.competence-item) .description {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.competence-item) .cartes .carte {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.competence-item) .cartes .carte:nth-child(1) { animation-delay: 0.3s; }
+main:has(.competence-item) .cartes .carte:nth-child(2) { animation-delay: 0.4s; }
+main:has(.competence-item) .cartes .carte:nth-child(3) { animation-delay: 0.5s; }
+main:has(.competence-item) .cartes .carte:nth-child(4) { animation-delay: 0.6s; }
+main:has(.competence-item) .cartes .carte:nth-child(5) { animation-delay: 0.7s; }
+main:has(.competence-item) .cartes .carte:nth-child(6) { animation-delay: 0.8s; }
+main:has(.competence-item) .cartes .carte:nth-child(7) { animation-delay: 0.9s; }
+
+/* ---------- PARCOURS ---------- */
+
+main:has(.parcours) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.parcours) .description {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.parcours) .diplomes {
+    animation: apparition 0.7s ease 0.3s both;
+}
+
+main:has(.parcours) .cartes .carte {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.parcours) .cartes .carte:nth-child(1) { animation-delay: 0.4s; }
+main:has(.parcours) .cartes .carte:nth-child(2) { animation-delay: 0.55s; }
+main:has(.parcours) .cartes .carte:nth-child(3) { animation-delay: 0.7s; }
+
+/* ---------- STAGES ---------- */
+
+main:has(.logo) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.logo) .des {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.logo) .cartes .carte {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.logo) .cartes .carte:nth-child(1) { animation-delay: 0.3s; }
+main:has(.logo) .cartes .carte:nth-child(2) { animation-delay: 0.45s; }
+main:has(.logo) .cartes .carte:nth-child(3) { animation-delay: 0.6s; }
+
+/* ---------- ÉVÉNEMENTS ---------- */
+
+main:has(.galerie) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.galerie) .description {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.galerie) .galerie figure {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.galerie) .galerie figure:nth-child(1) { animation-delay: 0.3s; }
+main:has(.galerie) .galerie figure:nth-child(2) { animation-delay: 0.45s; }
+main:has(.galerie) .galerie figure:nth-child(3) { animation-delay: 0.6s; }
+
+main:has(.galerie) .carte {
+    animation: apparition 0.7s ease 0.7s both;
+}
+
+/* ---------- MATIÈRES ---------- */
+
+main:has(table) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(table) table {
+    animation: apparition 0.8s ease 0.2s both;
+}
+
+/* ---------- QUIZ ---------- */
+
+main:has(#quizFormRadio) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(#quizFormRadio) .des {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(#quizFormRadio) .carte {
+    animation: apparition 0.8s ease 0.3s both;
+}
+
+/* ---------- CONTACT ---------- */
+
+main:has(.contact) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.contact) .description {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.contact) form.carte {
+    animation: apparition 0.8s ease 0.3s both;
+}
+
+main:has(.contact) .coordonnees {
+    animation: apparition 0.8s ease 0.45s both;
+}
+
+/* ---------- IIT ---------- */
+
+main:has(.temoignage) .nomP {
+    animation: apparition 0.7s ease both;
+}
+
+main:has(.temoignage) .des {
+    animation: apparition 0.7s ease 0.15s both;
+}
+
+main:has(.temoignage) .badges {
+    animation: apparition 0.7s ease 0.3s both;
+}
+
+main:has(.temoignage) .images {
+    animation: apparition 0.7s ease 0.45s both;
+}
+
+main:has(.temoignage) .carte2 {
+    animation: apparition 0.7s ease 0.6s both;
+}
+
+main:has(.temoignage) .ceremonie {
+    animation: apparition 0.7s ease 0.75s both;
+}
+
+/* ---------- EFFETS AU SURVOL ---------- */
+
+main:has(.competence-item) .carte,
+main:has(.parcours) .carte,
+main:has(.logo) .carte {
+    transition: box-shadow 0.3s ease;
+}
+
+main:has(.competence-item) .carte:hover,
+main:has(.parcours) .carte:hover,
+main:has(.logo) .carte:hover {
+    box-shadow: 0 10px 28px rgba(216, 112, 147, 0.25);
+}
+
+main:has(.temoignage) .carte2 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main:has(.temoignage) .carte2:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(216, 112, 147, 0.25);
+}
+
+.buttonpink,
+.buttonpinkec,
+.social,
+.nav ul a {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+
+main:has(.competence-item) .carte:hover,
+main:has(.parcours) .carte:hover,
+main:has(.logo) .carte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(216, 112, 147, 0.25);
+}
+@keyframes apparition{
+    from{ opacity: 0; transform: translateY(24px); }
+    to{ opacity: 1; transform: none; }
+}
+
+main:has(.temoignage) .nomP{ animation: apparition 0.7s ease both; }
+main:has(.temoignage) .des{ animation: apparition 0.7s ease 0.15s both; }
+main:has(.temoignage) .badges{ animation: apparition 0.7s ease 0.3s both; }
+main:has(.temoignage) .images{ animation: apparition 0.7s ease 0.45s both; }
+main:has(.temoignage) .carte2{ animation: apparition 0.7s ease 0.6s both; }
+main:has(.temoignage) .ceremonie{ animation: apparition 0.7s ease 0.75s both; }
+
+main:has(.temoignage) .badges{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 32px;
+}
+main:has(.temoignage) .badge{
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid #F8C8DC;
+    color: #B8456F;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+main:has(.temoignage) figure{
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(216, 112, 147, 0.25);
+}
+main:has(.temoignage) figure img{
+    box-shadow: none;
+    border-radius: 0;
+    transition: transform 0.5s ease;
+}
+main:has(.temoignage) figure:hover img{
+    transform: scale(1.06);
+}
+
+main:has(.temoignage) .carte2{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+main:has(.temoignage) .carte2:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(216, 112, 147, 0.25);
+}
+
+main:has(.temoignage) .ceremonie{
+    margin-top: 40px;
+}
+main:has(.temoignage) .ceremonie .carte{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+main:has(.temoignage) .ceremonie video{
+    flex: none;
+    width: 55%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 18px;
+}
+main:has(.temoignage) .ceremonie .texteavecnonbr{
+    flex: 1;
+}
+main:has(.temoignage) .ceremonie .texteavecnonbr p{
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+header{
+    background-color: white;
+    border-bottom: 2px solid #F8C8DC;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 14px 32px;
+}
+.nomPrenom{
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #B8456F;
+    text-decoration: none;
+}
+.nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav ul a{
+    display: block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: #4A3B3F;
+    text-decoration: none;
+    font-size: 14px;
+}
+.nav ul a:hover{
+    background-color: #FDE8EF;
+}
+.nav ul a.active{
+    background-color: #B8456F;
+    color: white;
+}
+footer{
+    background-color: #F5E6DA;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+footer p{
+    margin: 0;
+}
+@media (max-width: 600px){
+
+    main{
+        padding: 30px 20px;
+    }
+
+    .nomP{
+        font-size: 36px;
+    }
+
+    .nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav ul{
+        justify-content: center;
+    }
+
+    main:has(.acc) .cartes,
+    main:has(.competence-item) .cartes{
+        grid-template-columns: 1fr;
+    }
+
+    main:has(.texteavecnonbr) .cartes{
+        flex-direction: column;
+    }
+
+    .acc{
+        flex-direction: column;
+        text-align: center;
+    }
+    main:has(.competence-item) .nomp{
+    min-height: 0;
+}
+    .flower {
+        display: none;
+    }
+
+}
+body:has(.acc) video.fond{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.3;
+    z-index: -1;
+   
+}
+/* souris  */
+body, a, button {
+    cursor: none;
+}
+.flower {
+    position: fixed;
+    font-size: 16x;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 9999;
+
+    filter: drop-shadow(0 0 6px #FF69B4)
+            drop-shadow(0 0 12px #FFB6C1);
+
+    transition: font-size 0.2s, filter 0.2s;
+}
+
+/* Quand on passe sur un bouton */
+.flower.grand {
+    font-size: 22px;
+
+    filter: drop-shadow(0 0 10px #FF69B4)
+            drop-shadow(0 0 20px #FFB6C1);
+}
+
+
+

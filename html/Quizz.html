@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz Farah Mkaouar</title>
+    <link rel="icon" type="image/jpeg" href="../images/logo.jpg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body onload="generateQuestions()">
+    <main>
+        <h1 class="nomP">Quizz : Qui me connaît vraiment ?</h1>
+        <p class="des">15 questions · Votre note s'affiche après validation.</p>
+
+        <section class="cartes">
+            <article class="carte">
+                <p class="pinkF" id="question"></p>
+                <h2 class="nomp" id="intitule"></h2>
+                <p class="consigne" id="choix"></p>
+
+                <form id="quizFormRadio">
+                    <div class="carte3">
+                        <input type="radio" name="answer" value="A" id="A">
+                        <label for="A" id="labelA"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="radio" name="answer" value="B" id="B">
+                        <label for="B" id="labelB"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="radio" name="answer" value="C" id="C">
+                        <label for="C" id="labelC"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="radio" name="answer" value="D" id="D">
+                        <label for="D" id="labelD"></label>
+                    </div>
+                </form>
+
+                <form id="quizFormcheckbox" hidden>
+                    <div class="carte3">
+                        <input type="checkbox" name="answer" value="A" id="cbA">
+                        <label for="cbA" id="labelcbA"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="checkbox" name="answer" value="B" id="cbB">
+                        <label for="cbB" id="labelcbB"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="checkbox" name="answer" value="C" id="cbC">
+                        <label for="cbC" id="labelcbC"></label>
+                    </div>
+                    <div class="carte3">
+                        <input type="checkbox" name="answer" value="D" id="cbD">
+                        <label for="cbD" id="labelcbD"></label>
+                    </div>
+                </form>
+
+                <div id="feedback" class="feedback" role="status" hidden>
+                    <h3 id="feedbackTitre"></h3>
+                    <p id="feedbackTexte"></p>
+                </div>
+
+                <button class="buttonpink" type="button" id="valider" onclick="suivant()">Valider</button>
+                <button class="buttonpink" type="button" id="recommencer" onclick="resetQuiz()"
+                    hidden>Recommencer</button>
+            </article>
+        </section>
+
+        <section class="resultat" id="resultat" hidden>
+            <article class="carte2">
+                <h2 class="nomp">Ta note : <span id="note"></span></h2>
+                <ol id="corrections"></ol>
+            </article>
+        </section>
+
+        <audio id="audio" preload="none"></audio>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="../js/javascript.js"></script>
+</body>
+
+</html>
