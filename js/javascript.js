@@ -809,7 +809,7 @@ document.body.insertAdjacentHTML("afterbegin", `
             <li><a href="../html/Matieres.html">Matières</a></li>
             <li><a href="../html/Passion.html">Passion</a></li>
             <li><a href="../html/Quizz.html">Quizz</a></li>
-            <li><a href="../html/Contact.html">Contact</a></li>
+            <li><a href="../html/contact.html">Contact</a></li>
             <li><a href="../html/IIT.html">IIT</a></li>
         </ul>
     </nav>
