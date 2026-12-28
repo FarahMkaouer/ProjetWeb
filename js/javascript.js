@@ -496,7 +496,7 @@ function afficherQuestion() {
     document.getElementById("intitule").textContent = q.intitule;
     document.getElementById("feedback").hidden = true;
 
-    // Réinitialiser les réponses
+   
     document.querySelectorAll('input[name="answer"]').forEach(input => {
         input.checked = false;
         input.disabled = false;
@@ -532,7 +532,6 @@ function afficherQuestion() {
 
 function suivant() {
 
-    // 1er clic : on valide la réponse et on affiche le feedback
     if (!valide) {
 
         if (document.querySelectorAll('input[name="answer"]:checked').length === 0) {
@@ -560,7 +559,6 @@ function suivant() {
         return;
     }
 
-    // 2e clic : question suivante ou fin du quiz
     indice++;
 
     if (indice < questionsAleatoires.length) {
@@ -746,7 +744,6 @@ async function envoyer(event) {
     const erreur = document.getElementById("erreur");
     const succes = document.getElementById("succes");
 
-    // Masquer les anciens messages
     erreur.hidden = true;
     erreur.textContent = "";
     succes.hidden = true;
@@ -783,10 +780,9 @@ async function envoyer(event) {
 
         console.log("Envoi réussi :", resultat);
 
-        // Afficher le message de succès
+       
         succes.hidden = false;
 
-        // Réinitialiser le formulaire
         document.getElementById("formContact").reset();
 
     } catch (error) {
